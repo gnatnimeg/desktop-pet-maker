@@ -1,0 +1,31 @@
+{
+  "name": "Pip",
+  "slug": "pip",
+  "species": "penguin",
+  "palette": {
+    "D": "#3a4668", "L": "#566592", "S": "#2a334f", "B": "#f6f3ea", "b": "#d9d6cf",
+    "F": "#f2a33a", "q": "#cf7d1f", "j": "#d94f4f", "k": "#ef7d72",
+    "o": "#151a2b"
+  },
+  "body": {
+    "steps": [
+      {"poly": [[11, 40], [5, 45], [13, 45]], "fill": "S"},
+      {"squircle": [22, 33, 12.5, 12.6, 2.3], "fill": ["D", "L", "S"]},
+      {"ellipse": [25.5, 35, 8.6, 10], "fill": ["B", "B", "b"], "inside": true},
+      {"ellipse": [23, 13.5, 11.5, 10.8], "fill": ["D", "L", "S"]},
+      {"ellipse": [28, 15, 6.6, 6.4], "fill": "B", "inside": true},
+      {"poly": [[33, 13], [40, 16.5], [33, 19]], "fill": "F", "line": true},
+      {"rect": [12, 22, 33, 24], "fill": "j", "line": true},
+      {"rect": [13, 23, 32, 23], "fill": "k"}
+    ]
+  },
+  "fur": ["D", "L", "S"],
+  "foot": ["F", "F", "q"],
+  "head": [11, 2, 34, 24],
+  "neck": 24,
+  "shoulders": [[12.5, 27], [30.5, 27]],
+  "feet": [[16.5, 45.4], [28, 45.4]],
+  "face": {"eyes": [[27, 11]], "eye_style": "small", "mouth": [33, 19], "blush": [[27, 17]], "always_blush": true},
+  "object": {"preset": "book"},
+  "hold": [18, 26]
+}

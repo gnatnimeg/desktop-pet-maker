@@ -1,0 +1,43 @@
+{
+  "name": "Miso",
+  "slug": "miso",
+  "species": "orange tabby cat",
+  "palette": {
+    "0": "#f0943a", "1": "#fbd9a5", "2": "#532711", "3": "#2f7f8f", "4": "#be6421",
+    "5": "#f0a59b", "6": "#f9b266", "7": "#d9606a", "8": "#48a3b3",
+    "o": "#4a210e", "e": "#2b1408", "n": "#5b2a12"
+  },
+  "body": {
+    "grid": "body.txt",
+    "axis": 21.5,
+    "steps": [
+      {"rect": [0, 25, 47, 47], "fill": "."},
+      {"rect": [14, 13, 17, 14], "fill": "0", "mirror": true},
+      {"rect": [14, 15, 16, 17], "fill": "0", "mirror": true},
+      {"ellipse": [21.5, 19.5, 6.6, 4.6], "fill": "1"},
+      {"pixels": [[20, 16], [21, 16], [22, 16], [21, 17]], "fill": "7"},
+      {"pixels": [[13, 5], [13, 6]], "fill": "5", "mirror": true},
+      {"poly": [[13, 43], [5, 42], [3, 38], [3, 33], [6, 32], [7, 37], [14, 39]], "fill": "0"},
+      {"rect": [3, 32, 6, 34], "fill": "4", "inside": true},
+      {"squircle": [21.5, 35.5, 9, 10.3, 2.4], "fill": ["0", "6", "4"], "line": true},
+      {"ellipse": [21.5, 38.5, 5.6, 6.5], "fill": "1", "inside": true},
+      {"rect": [14, 24, 28, 27], "fill": "3", "line": true},
+      {"rect": [15, 25, 27, 25], "fill": "8"}
+    ]
+  },
+  "fur": ["0", "6", "4"],
+  "head": [9, 2, 33, 24],
+  "neck": 24,
+  "shoulders": [[13.5, 29.5], [29.5, 29.5]],
+  "feet": [[16.2, 45.4], [26.8, 45.4]],
+  "face": {
+    "eye_style": "big",
+    "eyes": [[14, 12], [25, 12]],
+    "mouth": [21, 18],
+    "blush": [[12, 18], [30, 18]],
+    "always_blush": true
+  },
+  "object": {"preset": "mug"},
+  "hold": [16, 28],
+  "watch": {"typing": false, "claude_app": false}
+}

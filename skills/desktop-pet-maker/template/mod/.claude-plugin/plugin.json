@@ -1,0 +1,6 @@
+{
+  "name": "{{SLUG}}",
+  "version": "0.1.0",
+  "description": "{{NAME}}, a pixel-art pet that keeps you company and reacts to tool calls",
+  "types": "./types/index.d.ts"
+}

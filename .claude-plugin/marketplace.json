@@ -1,0 +1,12 @@
+{
+  "name": "desktop-pet-maker",
+  "description": "Make your own pixel-art desktop pet from a picture.",
+  "owner": {"name": "gnatnimeg"},
+  "plugins": [
+    {
+      "name": "desktop-pet-maker",
+      "source": "./",
+      "description": "Turns a reference picture into a pixel-art desktop pet for Windows, with a Claude Code mod it reacts to."
+    }
+  ]
+}
