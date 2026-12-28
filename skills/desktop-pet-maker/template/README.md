@@ -16,6 +16,7 @@ This adds shortcuts to the Start menu and to Startup, adds the mod to `~/.claude
 
 - Drag {{NAME}} anywhere. Double-click for a jump.
 - Right-click for skills, size, what it reacts to, and closing it.
+- To bring it back after closing: Windows key, type {{NAME}}, Enter.
 - In Claude Code, `/{{SLUG}}` shows {{NAME}} in a panel for that session. `/{{SLUG}} off` hides it.
 
 ## Privacy

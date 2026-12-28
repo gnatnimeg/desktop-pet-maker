@@ -9,6 +9,8 @@ From one picture you make a 48x48 pixel-art character. The scripts here turn tha
 
 Every pet can: breathe and blink, work while Claude Code runs a tool, jump when it succeeds, sulk under a rain cloud when it fails, go for a walk when nothing happens, dance, be shy, nap, think, lose its temper and regret it, say hi, and (if turned on) type along on a little laptop.
 
+Its right-click menu has the same skills as Kapi, the capybara this was made from (`examples/kapi`): Relax, Type on calculator (or whatever it holds), Happy jump + stars, Sulk under a rain cloud, Go for a walk, Dance party, Get shy, Take a nap, Think hard, Calculator rage quit, Say hello. Typing along on the laptop is not in the menu; it happens when the person types.
+
 Your real work is the drawing. The poses, animation, app and installer are done by the scripts, so do not rewrite them.
 
 ## What it needs
@@ -52,7 +54,9 @@ Then choose:
 
 ### 3. Write pet.json
 
-Read `reference/pet-json.md` for every setting and `reference/art-guide.md` for how to draw well at this size. Start from the closest example. Remember:
+Read `reference/pet-json.md` for every setting and `reference/art-guide.md` for how to draw well at this size. Start from the closest example: `kapi` (turned to the right, round body, no neck, a hat), `miso` (facing the viewer, from a grid) or `pip` (drawn from shapes). Remember:
+
+- **Take the colors from the picture itself** (`palette.json` has them), not from what the animal usually looks like. People notice when the base color is off.
 
 - The body in the grid has **no eyes, mouth, arms, feet or held object**. The scripts draw and move those. Paint them out of the reference.
 - The pet stands upright, even if the animal does not.
@@ -68,15 +72,28 @@ This draws `poses.png` beside `pet.json`. Act on each "look at this" line, then 
 
 Compare the standing pose with the reference and ask yourself whether the owner would recognize it.
 
-### 5. Build, and show the person
+### 5. Show the drawing and ask, before building
+
+Show the person `poses.png`, or an enlarged crop of STANDING and a few faces, and say in a line or two what you took from the picture and what you left out. Then ask what to change. **Wait for their yes before you build and install.** Kapi took seven rounds here, and they are what made her good.
+
+When they correct you:
+
+- **Find the cause, not only the symptom.** "It looks like a dog" is about proportions, not about detail. See "When it looks like the wrong animal" in `reference/art-guide.md`.
+- **Change only what they named.** Keep the parts they said are good exactly as they are, and say that you did.
+- **If they send another picture**, ask or work out what it is for: the colors, the outline, or the pose. Take only that from it.
+- If the same complaint comes back after a fix, your idea of the cause was wrong. Try a different one instead of pushing the same change further.
+
+`reference/how-kapi-was-made.md` shows these rounds from start to finish.
+
+### 6. Build, and show the result
 
 ```
 python SKILL_DIR/scripts/build_pet.py pet.json --out my-pet
 ```
 
-Look at everything in `my-pet/preview/`, the dark sheets too. Then show the person `poses.png` and `skills-light.png`, and ask what to change. To change something, edit `pet.json` and build into the same folder again.
+Look at everything in `my-pet/preview/`, the dark sheets too. Then show the person `skills-light.png` or `skills-dark.png`, whichever matches their desktop. To change something, edit `pet.json` and build into the same folder again.
 
-### 6. Install
+### 7. Install
 
 The person runs this in **their own PowerShell window**, in the `my-pet` folder, once the folder is where it will stay:
 
@@ -93,7 +110,8 @@ If you are not on their computer, give them the `my-pet` folder as a zip.
 
 Then:
 
-- The pet appears in the bottom-right corner and waves.
+- The pet appears in the bottom-right corner and waves. It does so again each time Windows starts.
+- Drag it anywhere. Right-click for **Skills**, **Size**, and closing it. To bring it back: Windows key, type its name, Enter.
 - Claude Code sessions that were already open must be opened again before the pet follows them.
 - `/<slug>` in Claude Code shows the pet in a panel for that session, `/<slug> off` hides it. The panel never opens by itself.
 

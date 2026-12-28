@@ -2,20 +2,24 @@
 
 A [Claude](https://claude.com/claude-code) skill that turns a picture you upload into your own pixel-art desktop pet for Windows.
 
+![Three pets made with this skill: Kapi, Miso and Pip](docs/pets.gif)
+
+It is made from the way [Kapi](https://github.com/gnatnimeg/kapi) was made, the capybara on the left. You give Claude a picture of your pet, your drawing, or your own character. Claude draws it as pixel art, shows you, and corrects it until you say yes. Then the scripts turn that one drawing into 49 poses, a floating desktop pet, and a Claude Code mod.
+
 ![From a reference picture to a pixel-art pet](docs/from-picture-to-pet.png)
-
-You give Claude a picture of your cat, your drawing, or your own character. Claude redraws it as pixel art, and the scripts in this skill turn that drawing into 49 poses, a floating desktop pet, and a Claude Code mod.
-
-![Two pets made with this skill](docs/pets.gif)
 
 ## What every pet can do
 
 - **Follow Claude Code**: it works while a tool runs, jumps when it succeeds, and sulks under a rain cloud when it fails
-- **Skills** in its right-click menu: dance, be shy, nap, think, lose its temper (and regret it), say hi
+- **Skills** in its right-click menu, the same as Kapi's
 - **Walk around** when nothing has happened for a while
 - **Type along** on a little laptop when you type (off until you turn it on)
 - **React to the Claude app** while a reply is being written (off until you turn it on)
 - Be dragged anywhere, in three sizes, on light and dark desktops
+
+<img src="docs/kapi-menu.png" alt="Kapi's right-click menu with all her skills" width="525">
+
+![Each of Kapi's skills](docs/kapi-skills.png)
 
 ## Install the skill
 
@@ -34,7 +38,7 @@ Start a new session, attach a picture, and ask:
 
 > Make a desktop pet from this picture. Her name is Luna and she holds a mug.
 
-Claude shows you the poses, changes what you do not like, and builds a folder with the pet in it. Then you run `python install.py` in that folder, in your own PowerShell window.
+Claude shows you the drawing first. Say what is off, in your own words ("it looks like a dog", "rounder", "the color is wrong"), as often as you need. [Kapi took seven rounds](skills/desktop-pet-maker/reference/how-kapi-was-made.md). When you say yes, Claude builds a folder with the pet in it. Then you run `python install.py` in that folder, in your own PowerShell window.
 
 Good pictures show the whole character on a plain background. Photos work too: Claude then draws an upright version with the same colors and markings.
 

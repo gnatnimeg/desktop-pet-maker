@@ -106,4 +106,6 @@ Or your own, at most 11x11:
 }
 ```
 
+Either kind may have an `action`, the menu's name for working with it, such as `"Type on calculator"`. Ready-made objects have one already.
+
 `rows_2` is the second picture while the pet works (a changing screen, steam). Without it the object stays still. Draw its outline with `o`. Its palette is its own, so letters may repeat the pet's.

@@ -1,7 +1,7 @@
 {
   "name": "desktop-pet-maker",
   "description": "A skill that turns a reference picture into a pixel-art desktop pet for Windows, with a Claude Code mod it reacts to.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": {"name": "gnatnimeg"},
   "homepage": "https://github.com/gnatnimeg/desktop-pet-maker",
   "license": "MIT"

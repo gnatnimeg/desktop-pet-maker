@@ -73,7 +73,7 @@ ROAM_FOR_S = 10
 # plays when picked there (idle just stops whatever is playing).
 BEHAVIORS = (
     ('idle', 'Relax (breathe + blink)'),
-    ('working', 'Work on the ' + INFO['object']),
+    ('working', INFO['action']),
     ('success', 'Happy jump + stars'),
     ('error', 'Sulk under a rain cloud'),
     ('roam', 'Go for a walk'),

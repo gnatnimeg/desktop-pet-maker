@@ -1,0 +1,48 @@
+{
+  "name": "Kapi",
+  "slug": "kapi-example",
+  "species": "capybara",
+  "palette": {
+    "o": "#2a140b",
+    "F": "#d9a262",
+    "h": "#e7b679",
+    "H": "#f0c78f",
+    "f": "#c08848",
+    "d": "#aa743c",
+    "m": "#aa743c",
+    "M": "#946230",
+    "B": "#f0cd98",
+    "b": "#e4b97f",
+    "e": "#1c0a02",
+    "w": "#ffffff",
+    "n": "#3a1d0c",
+    "r": "#f09a8a",
+    "N": "#2b3d78",
+    "D": "#1b2650",
+    "L": "#4864ad"
+  },
+  "body": {
+    "grid": "body.txt"
+  },
+  "fur": ["F", "h", "f"],
+  "head": [9, 1, 38, 22],
+  "neck": 23,
+  "shoulders": [[13.6, 25], [30.4, 25]],
+  "feet": [[15.5, 45.4], [30, 45.4]],
+  "foot_radius": [3.9, 2.4],
+  "face": {
+    "eyes": [[24, 10]],
+    "eye_style": "small",
+    "mouth": [34, 20],
+    "blush": [[22, 14]],
+    "always_blush": true
+  },
+  "object": {
+    "preset": "calculator"
+  },
+  "hold": [17, 25],
+  "watch": {
+    "typing": false,
+    "claude_app": false
+  }
+}

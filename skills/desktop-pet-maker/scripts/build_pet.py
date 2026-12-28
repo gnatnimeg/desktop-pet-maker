@@ -53,6 +53,11 @@ OBJECTS = {  # ready-made things to hold: the picture, and the same with its scr
         {5: 'oqWWWqqqPqo', 6: 'oqqWqqqqqqo'}),
 }
 
+ACTIONS = {  # what the Skills menu calls working with each of them
+    'calculator': 'Type on calculator', 'phone': 'Tap on phone', 'mug': 'Warm up with mug',
+    'book': 'Read the book', 'gamepad': 'Play on gamepad',
+}
+
 # ---- faces: patterns placed so that their '+' column and row fall on the anchor ----
 # Each is (dx, dy, rows): dx, dy is where the top-left letter goes from the anchor.
 EYES = {
@@ -240,6 +245,9 @@ class Pet:
         else:
             rows, other, colors = ob['rows'], ob.get('rows_2', ob['rows']), ob.get('palette', {})
         self.object_name = ob.get('name') or ob['preset']
+        self.action = ob.get('action') or ACTIONS.get(self.object_name, f'Play with {self.object_name.lower()}')
+        if not re.fullmatch(r'[A-Za-z][A-Za-z -]{0,29}', self.action):
+            raise Bad('object action: letters, spaces and hyphens, at most 30')
         if not re.fullmatch(r'[A-Za-z][A-Za-z -]{0,19}', self.object_name):
             raise Bad('object name: letters, spaces and hyphens, at most 20')
         spare = [c for c in 'qsxyzjklmtUXZ' + '9876543210' if c not in self.pal and c not in RESERVED]
@@ -588,7 +596,7 @@ class Pet:
         watch = self.spec.get('watch', {})
         return {
             'name': self.spec['name'], 'slug': self.spec['slug'], 'species': self.spec['species'],
-            'object': self.object_name.lower(), 'rim': '#%02x%02x%02x' % tuple(base),
+            'object': self.object_name.lower(), 'action': self.action, 'rim': '#%02x%02x%02x' % tuple(base),
             'port': 47400 + sum(ord(c) * 31 ** i for i, c in enumerate(self.spec['slug'])) % 2000,
             'watch_typing': bool(watch.get('typing', False)),
             'watch_claude_app': bool(watch.get('claude_app', False)),
